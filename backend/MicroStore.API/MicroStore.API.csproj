@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework> <!-- You can change this to net7.0 or net6.0 -->
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <!-- These are the packages needed for the project -->
+  <ItemGroup>
+    <!-- For API controllers and web functionality -->
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="8.0.0" /> 
+    
+    <!-- For the In-Memory Database -->
+    <PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" Version="8.0.0" />
+
+    <!-- If you switch to PostgreSQL, you would add this: -->
+    <!-- <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="8.0.0" /> -->
+
+    <!-- For API documentation (Swagger) -->
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.4.0" />
+  </ItemGroup>
+
+</Project>
